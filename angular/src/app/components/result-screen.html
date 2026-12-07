@@ -1,0 +1,50 @@
+<section aria-labelledby="resultado" class="rounded-3xl bg-white p-6 text-center shadow-sm ring-1 ring-slate-200">
+  <p class="text-sm font-semibold uppercase tracking-wide text-violet-600">{{ category().icon }} {{ category().name }}</p>
+  <h2 id="resultado" #heading tabindex="-1" class="mt-2 text-2xl font-bold text-slate-900 outline-none">{{ message() }}</h2>
+  <p class="mt-4 text-5xl font-black tabular-nums text-violet-700" data-testid="final-score">
+    {{ quiz().score }}<span class="ml-2 text-lg font-semibold text-slate-500">pontos</span>
+  </p>
+  <p class="mt-2 text-slate-600" data-testid="final-correct">
+    {{ name() }}, você acertou {{ correct() }} de {{ total() }} ({{ percent() }}%).
+  </p>
+  <p class="mt-1 text-sm text-slate-500" data-testid="final-position">
+    @if (position(); as position) {
+      Você ficou em {{ position }}º lugar no ranking de {{ category().name }}.
+    } @else {
+      Dessa vez não deu para entrar no top 10.
+    }
+  </p>
+
+  <div class="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+    <button
+      type="button"
+      (click)="playAgain.emit()"
+      class="rounded-2xl bg-violet-600 px-6 py-3 font-semibold text-white transition hover:bg-violet-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-violet-200"
+    >
+      Jogar de novo
+    </button>
+    <button
+      type="button"
+      (click)="home.emit()"
+      class="rounded-2xl border-2 border-slate-200 px-6 py-3 font-semibold text-slate-700 transition hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-violet-200"
+    >
+      Voltar ao início
+    </button>
+  </div>
+
+  <h3 class="mt-8 text-left font-bold text-slate-900">Revisão</h3>
+  <ol class="mt-3 space-y-2 text-left" aria-label="Revisão das respostas">
+    @for (answer of quiz().answers; track answer.question.question; let i = $index) {
+      <li class="flex gap-3 rounded-xl bg-slate-50 p-3 text-sm">
+        <span aria-hidden="true" [class]="answer.correct ? 'text-emerald-600' : 'text-rose-600'">{{ answer.correct ? '✔' : '✘' }}</span>
+        <div>
+          <p class="font-medium text-slate-800">
+            {{ i + 1 }}. {{ answer.question.question }}
+            <span class="sr-only">{{ answer.correct ? ' Acertou.' : ' Errou.' }}</span>
+          </p>
+          <p class="text-slate-500">Resposta: {{ answer.question.options[answer.question.answer] }}</p>
+        </div>
+      </li>
+    }
+  </ol>
+</section>

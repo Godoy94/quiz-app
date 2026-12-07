@@ -1,0 +1,47 @@
+<div class="min-h-screen bg-gradient-to-b from-violet-100 via-slate-50 to-slate-100">
+  <div class="mx-auto max-w-3xl px-4 py-10">
+    <header class="mb-8 text-center">
+      <p class="text-sm font-semibold uppercase tracking-widest text-violet-600">Quiz</p>
+      <h1 class="text-4xl font-black tracking-tight text-slate-900">Quanto você sabe?</h1>
+      <p class="mt-2 text-slate-600">Escolha um tema, responda antes do tempo acabar e tente chegar ao topo do ranking.</p>
+    </header>
+
+    <main>
+      @switch (screen()) {
+        @case ('home') {
+          <app-home-screen
+            [initialName]="name()"
+            [ranking]="ranking()"
+            (started)="start($event.name, $event.category)"
+          />
+        }
+        @case ('playing') {
+          @if (quiz(); as quiz) {
+            @if (category(); as category) {
+              <app-quiz-screen
+                [category]="category"
+                [quiz]="quiz"
+                (answered)="dispatch({ type: 'answer', option: $event })"
+                (next)="next()"
+              />
+            }
+          }
+        }
+        @case ('result') {
+          @if (quiz(); as quiz) {
+            @if (category(); as category) {
+              <app-result-screen
+                [name]="name()"
+                [category]="category"
+                [quiz]="quiz"
+                [position]="position()"
+                (playAgain)="start(name(), category)"
+                (home)="screen.set('home')"
+              />
+            }
+          }
+        }
+      }
+    </main>
+  </div>
+</div>
