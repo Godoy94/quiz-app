@@ -1,0 +1,172 @@
+{
+  "categories": [
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "description": "Tipos, arrays e as pegadinhas clássicas da linguagem.",
+      "icon": "🟨",
+      "questions": [
+        {
+          "question": "Qual é o resultado de typeof null?",
+          "options": ["\"null\"", "\"object\"", "\"undefined\"", "\"number\""],
+          "answer": 1,
+          "explanation": "É um bug histórico da linguagem que nunca foi corrigido para não quebrar sites antigos."
+        },
+        {
+          "question": "Qual método cria um novo array só com os itens que passam em um teste?",
+          "options": ["map", "filter", "reduce", "forEach"],
+          "answer": 1,
+          "explanation": "O filter devolve um array novo com os itens em que a função retornou true."
+        },
+        {
+          "question": "O que 0.1 + 0.2 === 0.3 retorna?",
+          "options": ["true", "false", "undefined", "Dá erro"],
+          "answer": 1,
+          "explanation": "Por causa do ponto flutuante, 0.1 + 0.2 dá 0.30000000000000004."
+        },
+        {
+          "question": "Qual palavra-chave declara uma variável que não pode ser reatribuída?",
+          "options": ["var", "let", "const", "static"],
+          "answer": 2,
+          "explanation": "Com const não dá para reatribuir, mas objetos e arrays ainda podem ser alterados por dentro."
+        },
+        {
+          "question": "Qual é o valor de [1, 2, 3].length?",
+          "options": ["2", "3", "4", "undefined"],
+          "answer": 1,
+          "explanation": "length conta quantos itens o array tem, e não o último índice."
+        },
+        {
+          "question": "O que o operador === compara?",
+          "options": ["Só o valor", "Valor e tipo", "Só o tipo", "O tamanho"],
+          "answer": 1,
+          "explanation": "O === não faz conversão de tipo, por isso 1 === \"1\" é false."
+        },
+        {
+          "question": "Qual destes NÃO é um tipo primitivo do JavaScript?",
+          "options": ["string", "boolean", "symbol", "array"],
+          "answer": 3,
+          "explanation": "Array é um objeto. Tanto que typeof [] retorna \"object\"."
+        },
+        {
+          "question": "Qual método transforma um objeto em texto JSON?",
+          "options": ["JSON.parse", "JSON.stringify", "Object.toString", "String.json"],
+          "answer": 1,
+          "explanation": "JSON.stringify gera o texto; JSON.parse faz o caminho contrário."
+        }
+      ]
+    },
+    {
+      "id": "geografia-brasil",
+      "name": "Geografia do Brasil",
+      "description": "Estados, capitais, rios e regiões do país.",
+      "icon": "🇧🇷",
+      "questions": [
+        {
+          "question": "Qual é a capital do Brasil?",
+          "options": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
+          "answer": 2,
+          "explanation": "Brasília é a capital desde 1960. Antes disso, era o Rio de Janeiro."
+        },
+        {
+          "question": "Qual é o maior estado brasileiro em área?",
+          "options": ["Pará", "Amazonas", "Mato Grosso", "Minas Gerais"],
+          "answer": 1,
+          "explanation": "O Amazonas tem mais de 1,5 milhão de km², quase 20% do território nacional."
+        },
+        {
+          "question": "Quantos estados o Brasil tem, sem contar o Distrito Federal?",
+          "options": ["24", "25", "26", "27"],
+          "answer": 2,
+          "explanation": "São 26 estados mais o Distrito Federal, somando 27 unidades federativas."
+        },
+        {
+          "question": "Qual é a capital de Santa Catarina?",
+          "options": ["Joinville", "Florianópolis", "Blumenau", "Chapecó"],
+          "answer": 1,
+          "explanation": "Joinville é a maior cidade do estado, mas a capital é Florianópolis."
+        },
+        {
+          "question": "Qual rio é conhecido como \"Velho Chico\"?",
+          "options": ["Rio Paraná", "Rio Tocantins", "Rio São Francisco", "Rio Parnaíba"],
+          "answer": 2,
+          "explanation": "O São Francisco nasce em Minas Gerais e atravessa boa parte do Nordeste."
+        },
+        {
+          "question": "A maior parte do Pantanal fica em qual região?",
+          "options": ["Norte", "Centro-Oeste", "Sul", "Sudeste"],
+          "answer": 1,
+          "explanation": "O Pantanal fica principalmente em Mato Grosso e Mato Grosso do Sul."
+        },
+        {
+          "question": "Qual é o menor estado brasileiro em área?",
+          "options": ["Alagoas", "Sergipe", "Rio de Janeiro", "Espírito Santo"],
+          "answer": 1,
+          "explanation": "Sergipe tem cerca de 21 mil km²."
+        },
+        {
+          "question": "Qual é a cidade mais populosa do Brasil?",
+          "options": ["Rio de Janeiro", "Brasília", "São Paulo", "Belo Horizonte"],
+          "answer": 2,
+          "explanation": "São Paulo passa dos 11 milhões de habitantes."
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-gerais",
+      "name": "Conhecimentos gerais",
+      "description": "Um pouco de ciência, arte e curiosidades.",
+      "icon": "🧠",
+      "questions": [
+        {
+          "question": "Quantos planetas tem o Sistema Solar?",
+          "options": ["7", "8", "9", "10"],
+          "answer": 1,
+          "explanation": "Desde 2006, Plutão é classificado como planeta anão."
+        },
+        {
+          "question": "Qual é o maior oceano da Terra?",
+          "options": ["Atlântico", "Índico", "Pacífico", "Ártico"],
+          "answer": 2,
+          "explanation": "O Pacífico cobre cerca de um terço da superfície do planeta."
+        },
+        {
+          "question": "Quem pintou a Mona Lisa?",
+          "options": ["Michelangelo", "Leonardo da Vinci", "Rafael", "Van Gogh"],
+          "answer": 1,
+          "explanation": "Leonardo da Vinci pintou o quadro no começo do século XVI. Hoje ele fica no Louvre."
+        },
+        {
+          "question": "Qual é o símbolo químico do ouro?",
+          "options": ["Ag", "Au", "Go", "Or"],
+          "answer": 1,
+          "explanation": "Au vem do latim aurum. Ag é a prata."
+        },
+        {
+          "question": "Em que ano o ser humano pisou na Lua pela primeira vez?",
+          "options": ["1965", "1969", "1972", "1959"],
+          "answer": 1,
+          "explanation": "Foi com a missão Apollo 11, em julho de 1969."
+        },
+        {
+          "question": "Quantos lados tem um hexágono?",
+          "options": ["5", "6", "7", "8"],
+          "answer": 1,
+          "explanation": "Hexa quer dizer seis. Os favos de mel das abelhas têm esse formato."
+        },
+        {
+          "question": "Qual é o maior animal do mundo?",
+          "options": ["Elefante-africano", "Baleia-azul", "Girafa", "Tubarão-baleia"],
+          "answer": 1,
+          "explanation": "A baleia-azul pode passar dos 30 metros de comprimento."
+        },
+        {
+          "question": "Qual é o menor país do mundo?",
+          "options": ["Mônaco", "Vaticano", "San Marino", "Malta"],
+          "answer": 1,
+          "explanation": "O Vaticano tem menos de meio quilômetro quadrado e fica dentro de Roma."
+        }
+      ]
+    }
+  ]
+}
